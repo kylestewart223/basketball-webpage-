@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Webpage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Welcome to My Webpage</h1>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#facts">Fun Facts</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    <!-- About Section (uses user's paragraph) -->
+    <section id="about" class="section">
+      <h2>My Favorite Hobby: Basketball</h2>
+      <p>
+        I really enjoy playing basketball. It helps me stay active, practice teamwork,
+        and challenge myself to improve. I love shooting three-pointers and playing
+        with my friends at the park. It’s also fun to watch NBA games and learn new moves!
+      </p>
+      <p>
+        Learn more about basketball at
+        <a href="https://www.nba.com" target="_blank" rel="noopener">NBA.com</a>.
+      </p>
+    </section>
+
+    <!-- Fun Facts (promoted from user's h3) -->
+    <section id="facts" class="section">
+      <h2>Fun Facts About Basketball</h2>
+      <ul>
+        <li>Three-pointers are my favorite shots to practice.</li>
+        <li>Playing at the park with friends keeps it fun and competitive.</li>
+        <li>I like watching NBA games to pick up new moves and strategies.</li>
+      </ul>
+    </section>
+
+    <!-- Figure / Gallery (uses user's image URL) -->
+    <section id="gallery" class="section">
+      <h2>Gallery</h2>
+      <figure>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Basketball.png"
+          alt="Basketball"
+          width="600"
+          height="600"
+          loading="lazy"
+        >
+        <figcaption>Basketball keeps me active and learning new skills.</figcaption>
+      </figure>
+
+      <!-- Placeholders you can replace later with real photos -->
+      <div class="thumbs" aria-label="Photo placeholders">
+        <div class="thumb" aria-hidden="true" title="Placeholder"></div>
+        <div class="thumb" aria-hidden="true" title="Placeholder"></div>
+        <div class="thumb" aria-hidden="true" title="Placeholder"></div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 My Basketball Page</p>
+  </footer>
+</body>
+</html>
